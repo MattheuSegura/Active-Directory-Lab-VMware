@@ -6,7 +6,7 @@ A two-server Active Directory environment built from scratch: a domain controlle
 
 ## 1. Summary
 
-I deployed a Windows Server 2025 domain controller, created a new forest and domain, built a branch-based OU structure, provisioned users and security groups, joined a second server to the domain, and verified Kerberos authentication and group membership from the client. I also completed all the bonus tasks. Every checkpoint was verified, and the build went smoothly with no major issues.
+I deployed a Windows Server 2025 domain controller, created a new forest and domain, built a branch-based OU structure, provisioned users and security groups, joined a second server to the domain, and verified Kerberos authentication and group membership from the client. Every checkpoint was verified, and the build went smoothly with no major issues.
 
 ## 2. Lab Environment
 
