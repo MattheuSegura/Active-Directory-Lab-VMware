@@ -1,6 +1,6 @@
 # Active Directory Home Lab: Windows Server 2025 on VMware Workstation
 
-A two-server Active Directory environment built from scratch: a domain controller, a domain-joined second server, a branch-based OU structure, users, security groups, and end-to-end authentication testing.
+A two-server Active Directory environment built from scratch: a domain controller, a domain-joined second server, a branch-based OU structure, users, security groups, and end-to-end authentication testing
 
 ---
 
