@@ -14,8 +14,8 @@ I deployed a Windows Server 2025 domain controller, created a new forest and dom
 |---|---|
 | **Host OS** | Windows 11 Pro |
 | **Hypervisor** | VMware Workstation Pro |
-| **DC01** | Windows Server 2025 Standard, 8 GB RAM, 2 vCPU. Roles: AD DS, DNS, Global Catalog. Static IP: `192.168.161.128` / `255.255.255.0` |
-| **CLIENT01** | Windows Server 2025 Standard, 8 GB RAM, 2 vCPU. Domain-joined, acting as the client. Static IP: `192.168.161.129` / `255.255.255.0`. DNS: `192.168.161.128` (DC01) |
+| **DC01** | Windows Server 2025 Standard Evaluation, 8 GB RAM, 2 vCPU. Roles: AD DS, DNS, Global Catalog. Static IP: `192.168.161.128` / `255.255.255.0` |
+| **CLIENT01** | Windows Server 2025 Standard Evaluation, 8 GB RAM, 2 vCPU. Domain-joined, acting as the client. Static IP: `192.168.161.129` / `255.255.255.0`. DNS: `192.168.161.128` (DC01) |
 | **Lab network** | Both VMs on a VMware NAT network so they can reach each other |
 | **Host network** | Separate host-only network for the host OS |
 | **Domain** | `lab.local` (NetBIOS: `LAB`) |
